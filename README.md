@@ -1,1 +1,3 @@
+This repository accompanies the paper "**Enhancing the Automatic Classification of Metadiscourse in Low-Proficiency Learners' Spoken and Written English Texts Using XLNet**". The annotated data (a metadiscourse-annotated version of the ICNALE corpus) required to tune and run the models is not included in this repository, as the annotated corpus is still a work in progress and will be published later. For access to the preliminary version that was used for this paper, please ask us: w.guan@uva.nl
 
+The repository includes two versions of the script: one for prompt-based models (used with Llama3.3-70B) and one for tuning MLMs on the data.
